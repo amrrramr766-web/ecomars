@@ -1,0 +1,90 @@
+name: ecomars
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  cupertino_icons: ^1.0.8
+  curved_labeled_navigation_bar: ^2.0.6
+  dartz: ^0.10.1
+  flutter:
+    sdk: flutter
+  flutter_otp_text_field: ^1.4.0+2
+  flutter_rating_bar: ^4.0.1
+  flutter_screenutil: ^5.9.3
+  get: ^4.6.5
+  http: ^1.3.0
+  lottie: ^3.3.1
+  provider: ^6.1.2
+  shared_preferences: ^2.5.2
+flutter_screenutil: ^5.9.3
+get: ^4.6.6
+# DateTime
+jiffy: ^6.2.1
+intl: ^0.18.0
+http: ^0.13.1
+# Images
+cached_network_image: ^3.2.3
+image_picker: ^0.8.7+5
+# Animate
+show_up_animation: ^2.0.0
+auto_animated: ^3.1.0
+# Google Map
+flutter_polyline_points: ^1.0.0
+google_maps_flutter: ^2.3.0
+geolocator: ^9.0.2
+geocoding: ^2.1.0
+# Firebase And Notification
+firebase_messaging: ^14.6.2
+firebase_core: ^2.13.1
+flutter_local_notifications: ^14.1.1
+cloud_firestore: ^4.8.0
+# Local Data Cache
+sqflite: ^2.2.8+4
+shared_preferences: ^2.1.1
+path: ^1.8.2
+# Qrcode
+qr_flutter: ^4.0.0
+scan: ^1.6.0
+grouped_list: ^5.1.2
+url_launcher: ^6.1.11
+dropdown_search: ^5.0.6
+badges: ^3.1.1
+# Icon
+flutter_svg: ^2.0.5
+font_awesome_flutter: ^10.4.0
+fluttericon: ^2.0.0
+dartz: ^0.10.1
+# Google Auth
+google_sign_in: ^6.1.3
+device_preview: ^0.1.4-beta
+responsive_builder: ^0.7.0
+image_pickers: ^2.0.4+1
+flutter_otp_text_field: ^1.4.0+2
+dev_dependencies:
+  flutter_lints: ^3.0.2
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/images/
+   
+
+fonts:
+  - family: Cairo
+    fonts:
+      - asset: lib/assets/fonts/Cairo-Regular.ttf
+      - asset: lib/assets/fonts/Cairo-Bold.ttf
+      - asset: lib/assets/fonts/Cairo-Medium.ttf
+      - asset: lib/assets/fonts/Cairo-SemiBold.ttf
+      - asset: lib/assets/fonts/Cairo-Light.ttf
+      - asset: lib/assets/fonts/Cairo-ExtraLight.ttf
+      - asset: lib/assets/fonts/Cairo-ExtraBold.ttf
+      - asset: lib/assets/fonts/Cairo-Thin.ttf
+      - asset: lib/assets/fonts/Cairo-Black.ttf

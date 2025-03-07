@@ -1,0 +1,79 @@
+import 'package:ecomars/core/class/StatusRequest%20.dart';
+import 'package:ecomars/core/constant/routs.dart';
+import 'package:ecomars/core/functions/handlingData.dart';
+import 'package:ecomars/data/dataSorse/remote/auth/login.dart';
+import 'package:flutter/cupertino.dart';
+import 'package:get/get.dart';
+
+abstract class LoginController extends GetxController {
+  login();
+  goToSignUp();
+  goToForgetPassword();
+}
+
+class LoginControllerImp extends LoginController {
+  LoginData loginData = LoginData(Get.find());
+
+  GlobalKey<FormState> formstate = GlobalKey<FormState>();
+
+  late TextEditingController email;
+  late TextEditingController password;
+
+  bool isshowpassword = true;
+
+  StatusRequest? statusRequest;
+
+  showPassword() {
+    isshowpassword = isshowpassword == true ? false : true;
+    update();
+  }
+
+  @override
+  login() async {
+    if (formstate.currentState!.validate()) {
+      statusRequest = StatusRequest.loading;
+      update();
+      var response = await loginData.postdata(
+           email.text, password.text,);
+      response.fold((l) {
+        statusRequest = StatusRequest.failure;
+        Get.defaultDialog(title: "Error", middleText: "Server error occurred. Please try again later.");
+      }, (r) {
+        if (r['status'] == "success") {
+          statusRequest = StatusRequest.success;
+          Get.offNamed(AppRout.home);
+        } else {
+          Get.defaultDialog(
+              title: "ُWarning", middleText: "Email Or Password Not Correct");
+          statusRequest = StatusRequest.failure;
+        
+        }
+      });
+      update();
+    }
+  }
+
+  @override
+  goToSignUp() {
+    Get.offNamed(AppRout.singUp);
+  }
+
+  @override
+  void onInit() {
+    email = TextEditingController();
+    password = TextEditingController();
+    super.onInit();
+  }
+
+  @override
+  void dispose() {
+    email.dispose();
+    password.dispose();
+    super.dispose();
+  }
+
+  @override
+  goToForgetPassword() {
+    Get.toNamed(AppRout.forgetpassWord);
+  }
+}
