@@ -26,7 +26,7 @@ class TextSingUP extends StatelessWidget {
              Text(textone,textAlign: TextAlign.end,),
             InkWell(
               onTap: onTap,
-              child: Text(textwo,textAlign: TextAlign.end,style: TextStyle(color: ColorApp.primaryColor),)),
+              child: Text(textwo,textAlign: TextAlign.end,style: const TextStyle(color: ColorApp.primaryColor),)),
               ],
             );
   }

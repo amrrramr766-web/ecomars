@@ -9,7 +9,7 @@ class VerfiyCoderesetPasswordData {
   VerfiyCoderesetPasswordData(this.crud);
 
   Future<Either<StatusRequest, dynamic>> postdata( String email, String verficode) async {
-    var response = await crud.postData(AppLink.verifyCodeSingup, {
+    var response = await crud.postData(AppLink.verifycodeforgetpassword, {
       "verficode": verficode,
       "email": email,
       

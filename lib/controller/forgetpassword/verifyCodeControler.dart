@@ -25,7 +25,7 @@ class VerifycodecontrolerImp extends Verifycodecontroler {
     update();
 
     try {
-      final url = Uri.parse(AppLink.verifyCodeSingup);
+      final url = Uri.parse(AppLink.verifycodessignup);
       final response = await http.post(
         url,
         headers: {"Content-Type": "application/json"},

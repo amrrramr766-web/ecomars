@@ -3,8 +3,6 @@ import 'dart:convert';
 
 import 'package:ecomars/core/class/StatusRequest%20.dart';
 import 'package:ecomars/core/constant/routs.dart';
-import 'package:ecomars/core/functions/handlingData.dart';
-import 'package:ecomars/data/dataSorse/remote/auth/viryficodesignup.dart';
 import 'package:ecomars/linkAPI.dart';
 import 'package:get/get.dart';
 import 'package:http/http.dart' as http;
@@ -34,7 +32,7 @@ class VerifyCodeSignUpControllerImp extends VerifyCodeSignUpController {
     statusRequest = StatusRequest.loading;
     update();
 
-    final url = Uri.parse(AppLink.verifyCodeSingup); // Replace with your API URL
+    final url = Uri.parse(AppLink.verifycodessignup); // Replace with your API URL
     final response = await http.post(
       url,
       headers: {"Content-Type": "application/json"},

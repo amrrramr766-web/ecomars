@@ -14,7 +14,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 
 class Login extends StatelessWidget {
-  const Login({Key? key}) : super(key: key);
+  const Login({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -39,7 +39,7 @@ class Login extends StatelessWidget {
                 controller.statusRequest == StatusRequest.loading
                     ? const Center(child: CircularProgressIndicator())
                     : controller.statusRequest == StatusRequest.none
-                        ? Center(
+                        ? const Center(
                             child: Text(
                               'Error occurred. Please try again.',
                               style: TextStyle(color: Colors.red),

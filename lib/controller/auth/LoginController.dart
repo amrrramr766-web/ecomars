@@ -1,7 +1,8 @@
 import 'package:ecomars/core/class/StatusRequest%20.dart';
 import 'package:ecomars/core/constant/routs.dart';
-import 'package:ecomars/core/functions/handlingData.dart';
+import 'package:ecomars/core/services/services.dart';
 import 'package:ecomars/data/dataSorse/remote/auth/login.dart';
+import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:get/get.dart';
 
@@ -15,7 +16,7 @@ class LoginControllerImp extends LoginController {
   LoginData loginData = LoginData(Get.find());
 
   GlobalKey<FormState> formstate = GlobalKey<FormState>();
-
+MyServices myServices = Get.find();
   late TextEditingController email;
   late TextEditingController password;
 
@@ -41,6 +42,12 @@ class LoginControllerImp extends LoginController {
       }, (r) {
         if (r['status'] == "success") {
           statusRequest = StatusRequest.success;
+         myServices.sharedPreferences.setString("id", r['data']['users_id'].toString()) ;
+          myServices.sharedPreferences.setString("username", r['data']['users_name']) ;
+          myServices.sharedPreferences.setString("email", r['data']['users_email']) ;
+          myServices.sharedPreferences.setString("phone", r['data']['users_phone']) ;
+          myServices.sharedPreferences.setString("step", "2") ;
+
           Get.offNamed(AppRout.home);
         } else {
           Get.defaultDialog(
@@ -60,6 +67,10 @@ class LoginControllerImp extends LoginController {
 
   @override
   void onInit() {
+    FirebaseMessaging.instance.getToken().then((value) {
+      String? token = value;
+      print("=====token===$token");
+    });
     email = TextEditingController();
     password = TextEditingController();
     super.onInit();

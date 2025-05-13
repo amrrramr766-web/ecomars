@@ -10,5 +10,13 @@ class AppRout{
   static const String succsessResetPassword = "/succsessResetPassword";
   static const String succsessSingUp = "/succsessSingUp";
   static const String CheckEmail = "/CheckEmail";
+  static const String cart = "/cart";
+  static const String Checkout = "/Checkout";
+  static const String Addaddress = "/Addaddress";
+  static const String myfavorite = "/myfavorite";
+  static const String addressViwe = "/addressViwe";
+  static const String ItemsScreen = "/ItemsScreen";
+  static const String ProductDetails = "/ProductDetails";
+
 
 }

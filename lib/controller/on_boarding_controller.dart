@@ -19,7 +19,7 @@ class OnBoardingControllerImpl extends OnBoardingController {
   void next() {
     currentIndex++;
     if (currentIndex >= onBoardingList.length) {
-      myServices.sharedPreferences.setString('onBoarding', '1');
+      myServices.sharedPreferences.setString('step', '1');
       Get.offAllNamed('/login');
     }
    pageController.animateToPage(currentIndex, duration: const Duration(microseconds: 500), curve: Curves.easeInOut);

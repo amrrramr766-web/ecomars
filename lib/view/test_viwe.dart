@@ -8,7 +8,7 @@ class TestView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    TestController controller = Get.put(TestController());
+    Get.put(TestController());
     return Scaffold(
       appBar: AppBar(title: const Text("Title")),
       body: GetBuilder<TestController>(builder: (controller) {

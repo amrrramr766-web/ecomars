@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1010550331098",
+    "project_id": "ecomares-1",
+    "storage_bucket": "ecomares-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010550331098:android:14a8b9ea94d3748af6b7e3",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5MFT3damIwFEqVJx00wCzLOdWIidho7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

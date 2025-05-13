@@ -37,7 +37,6 @@ class ResetpasswordControllerImp extends ResetpasswordController {
 
       try {
         var response = await resetPasswordData.postdata(email!, password.text);
-        print("Controller Response: $response");
 
         statusRequest = handelingData(response);
 
@@ -55,22 +54,18 @@ class ResetpasswordControllerImp extends ResetpasswordController {
           },
         );
       } catch (e) {
-        print("Error: $e");
         statusRequest = StatusRequest.failure;
       }
 
       update();
     } else {
-      print("Form validation failed");
     }
   }
 
   
  @override
 void onInit() {
-  print("Get.arguments: ${Get.arguments}"); // Debugging line
   email = Get.arguments?['email']; // Extract email safely
-  print("Extracted email: $email"); // Debugging line
 
   if (email == null) {
     Get.defaultDialog(

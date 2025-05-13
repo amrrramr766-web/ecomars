@@ -66,7 +66,7 @@ class Verifycode extends StatelessWidget {
               onTap: ()
               {
               },
-              child: Text('check email',textAlign: TextAlign.end,style: TextStyle(color: ColorApp.primaryColor),)),
+              child: const Text('check email',textAlign: TextAlign.end,style: TextStyle(color: ColorApp.primaryColor),)),
               ],
             )
 

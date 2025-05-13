@@ -1,7 +1,4 @@
 import 'package:ecomars/controller/auth/verify_singup_page_controller.dart';
-import 'package:ecomars/controller/forgetpassword/verifyCodeControler.dart';
-import 'package:ecomars/core/class/StatusRequest%20.dart';
-import 'package:ecomars/core/class/handlingdata.dart';
 import 'package:ecomars/core/constant/color.dart';
 import 'package:ecomars/view/widget/auth/CustomLoginButton.dart';
 import 'package:ecomars/view/widget/auth/customBodyText.dart';
@@ -70,7 +67,7 @@ class VerifyCodeSignUp extends StatelessWidget {
               onTap: ()
               {
               },
-              child: Text('check email',textAlign: TextAlign.end,style: TextStyle(color: ColorApp.primaryColor),)),
+              child: const Text('check email',textAlign: TextAlign.end,style: TextStyle(color: ColorApp.primaryColor),)),
               ],
             )
 

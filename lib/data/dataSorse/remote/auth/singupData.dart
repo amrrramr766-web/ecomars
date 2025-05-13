@@ -9,7 +9,7 @@ class SignUpData {
   SignUpData(this.crud);
 
   Future<Either<StatusRequest, dynamic>> postdata(String name, String email, String password, String phone) async {
-    var response = await crud.postData(AppLink.SingUp, {
+    var response = await crud.postData(AppLink.signUp, {
       "name": name,
       "email": email,
       "password": password,

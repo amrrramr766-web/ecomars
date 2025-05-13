@@ -9,7 +9,7 @@ class ResetpasswordData {
   ResetpasswordData(this.crud);
 
   Future<Either<StatusRequest, dynamic>> postdata(String email, String password) async {
-    var response = await crud.postData(AppLink.resetpassword, {
+    var response = await crud.postData(AppLink.resetPassword, {
       "email": email,
       "password": password,
     });

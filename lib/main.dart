@@ -1,4 +1,3 @@
-import 'dart:io';
 import 'package:ecomars/core/localization/changelocal.dart';
 import 'package:ecomars/core/localization/translation.dart';
 import 'package:ecomars/core/services/services.dart';
@@ -8,20 +7,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 
+
+
+
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  HttpOverrides.global = MyHttpOverrides();
+  
   await initialServices();
   runApp(const MyApp());
 }
 
-class MyHttpOverrides extends HttpOverrides {
-  @override
-  HttpClient createHttpClient(SecurityContext? context) {
-    return super.createHttpClient(context)
-      ..badCertificateCallback = (X509Certificate cert, String host, int port) => true;
-  }
-}
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -51,10 +46,10 @@ class EMarket extends StatelessWidget {
       theme: controler.appTheme,
       translations: MyTranslation(),
       debugShowCheckedModeBanner: false,
-      title: 'Flutter Demo',
+      title: 'Ecommerce Course',
       locale: controler.language,
       initialBinding: MyBinding(),
-      getPages: getPages,
+      getPages: routes,
       //routes: routes,
     );
   }
